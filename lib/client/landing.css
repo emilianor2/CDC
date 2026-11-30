@@ -106,8 +106,9 @@ nav > a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .sections section { padding: clamp(1.5rem, 4vw, 3rem) clamp(0rem, 4vw, 3rem) clamp(1.5rem, 4vw, 3rem) 0; scroll-margin-top: 1rem; }
 .sections section + section { border-left: 1px solid var(--line); padding-left: clamp(1rem, 4vw, 3rem); }
 .sections h2, .contact h2 { margin: 0 0 .75rem; font-size: clamp(1.65rem, 3.5vw, 2.45rem); letter-spacing: -.055em; }
-.sections p { max-width: 33rem; margin: 0; color: var(--muted); line-height: 1.65; }
+.sections p, .contact p { max-width: 33rem; margin: 0; color: var(--muted); line-height: 1.65; }
 .contact { padding-block: clamp(1.5rem, 4vw, 3rem); border-bottom: 1px solid var(--line); }
+.contact p { margin-bottom: .75rem; }
 .contact-links, .contact-email { display: flex; align-items: center; gap: .75rem; }
 .contact-links { flex-wrap: wrap; row-gap: 0; }
 .contact-link { display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; font-weight: 700; text-underline-offset: .25em; }
