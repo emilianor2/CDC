@@ -105,8 +105,10 @@ nav > a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .sections { display: grid; grid-template-columns: 1fr 1fr; border-block: 1px solid var(--line); }
 .sections section { padding: clamp(1.5rem, 4vw, 3rem) clamp(0rem, 4vw, 3rem) clamp(1.5rem, 4vw, 3rem) 0; scroll-margin-top: 1rem; }
 .sections section + section { border-left: 1px solid var(--line); padding-left: clamp(1rem, 4vw, 3rem); }
-.sections h2 { margin: 0 0 .75rem; font-size: clamp(1.65rem, 3.5vw, 2.45rem); letter-spacing: -.055em; }
+.sections h2, .contact h2 { margin: 0 0 .75rem; font-size: clamp(1.65rem, 3.5vw, 2.45rem); letter-spacing: -.055em; }
 .sections p { max-width: 33rem; margin: 0; color: var(--muted); line-height: 1.65; }
+.contact { padding-block: clamp(1.5rem, 4vw, 3rem); border-bottom: 1px solid var(--line); }
+.instagram-link { display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; font-weight: 700; text-underline-offset: .25em; }
 .site-footer { padding-block: 1.5rem; color: var(--muted); font-size: .875rem; font-weight: 650; }
 
 @media (max-width: 48rem) {
